@@ -236,6 +236,7 @@ const tutorialPage = (t) => {
 <script type="application/ld+json">
 ${json({ '@context': 'https://schema.org', '@graph': graph })}
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -385,6 +386,7 @@ const indexPage = () => {
 <script type="application/ld+json">
 ${json({ '@context': 'https://schema.org', '@graph': graph })}
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

@@ -876,6 +876,8 @@
   "adf4b3df3360": "Lembrar suas quatro preferências via <code>chrome.storage.sync</code>, para elas acompanharem sua Conta do Google. <strong>Só configurações.</strong>",
   "f6ebb9bde3b6": "Sem rastreamento",
   "0d409b8b98e0": "Sem analytics, sem cookies, sem identificadores, <strong>sem chamadas a terceiros</strong> além dos arquivos que a página já referencia.",
+  "36f800782dd2": "Tudo acima se refere à extensão. Este site, svg.clasicwebtools.com, conta visualizações de página com o <a href=\"https://vercel.com/docs/analytics/privacy-policy\">Vercel Web Analytics</a>. Ele não usa cookies, não armazena nada no seu navegador, não identifica você nem segue você para outros sites. Registra a página, o site de origem e seu país, navegador e tipo de dispositivo. A extensão nunca o carrega.",
+  "df194aefcb6f": "Tudo acima se refere à extensão. Este site, svg.clasicwebtools.com, conta visualizações de página com o <a href=\"https://vercel.com/docs/analytics/privacy-policy\">Vercel Web Analytics</a>. Ele não usa cookies, não armazena nada no seu navegador, não identifica você nem segue você para outros sites. Registra a página, o site de origem e seu país, navegador e tipo de dispositivo. A extensão nunca o carrega.",
   "6cc3364a242c": "Código aberto",
   "c6c92f953eb6": "O SVG Downloader tem licença MIT e o código-fonte completo é público. Você não precisa acreditar nesta política — leia o código em <a href=\"https://github.com/Flozad/svg-downloader\">github.com/Flozad/svg-downloader</a> e confirme exatamente o que ele faz.",
   "06873543155f": "Mudanças e contato",

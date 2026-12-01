@@ -7739,6 +7739,20 @@
       "privacy"
     ]
   },
+  "36f800782dd2": {
+    "type": "html",
+    "text": "This website",
+    "pages": [
+      "privacy"
+    ]
+  },
+  "df194aefcb6f": {
+    "type": "html",
+    "text": "Everything above is about the extension. This website, svg.clasicwebtools.com, counts page views with <a href=\"https://vercel.com/docs/analytics/privacy-policy\">Vercel Web Analytics</a>. It sets no cookies and stores nothing in your browser, and it does not identify you or follow you to other sites. It records the page, the referring site, and your country, browser and device type. The extension never loads it.",
+    "pages": [
+      "privacy"
+    ]
+  },
   "6cc3364a242c": {
     "type": "html",
     "text": "Open source",

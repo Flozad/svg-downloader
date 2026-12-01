@@ -84,6 +84,7 @@ export const SHARED_PATH_PREFIXES = [
   '/robots.txt',
   '/sitemap.xml',
   '/llms.txt',
+  '/_vercel/',
 ];
 
 // Pages that exist as files but should stay out of the sitemap.
