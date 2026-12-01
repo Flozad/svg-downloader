@@ -876,6 +876,8 @@
   "adf4b3df3360": "Deine vier Einstellungen über <code>chrome.storage.sync</code> merken, damit sie deinem Google-Konto folgen. <strong>Nur Einstellungen.</strong>",
   "f6ebb9bde3b6": "Kein Tracking",
   "0d409b8b98e0": "Keine Analyse, keine Cookies, keine Kennungen, <strong>keine Drittanbieter-Aufrufe</strong> über die von der Seite ohnehin referenzierten Dateien hinaus.",
+  "36f800782dd2": "Alles oben Genannte betrifft die Erweiterung. Diese Website, svg.clasicwebtools.com, zählt Seitenaufrufe mit <a href=\"https://vercel.com/docs/analytics/privacy-policy\">Vercel Web Analytics</a>. Sie setzt keine Cookies, speichert nichts in deinem Browser, identifiziert dich nicht und verfolgt dich nicht auf andere Websites. Erfasst werden die Seite, die verweisende Website sowie Land, Browser und Gerätetyp. Die Erweiterung lädt sie nie.",
+  "df194aefcb6f": "Alles oben Genannte betrifft die Erweiterung. Diese Website, svg.clasicwebtools.com, zählt Seitenaufrufe mit <a href=\"https://vercel.com/docs/analytics/privacy-policy\">Vercel Web Analytics</a>. Sie setzt keine Cookies, speichert nichts in deinem Browser, identifiziert dich nicht und verfolgt dich nicht auf andere Websites. Erfasst werden die Seite, die verweisende Website sowie Land, Browser und Gerätetyp. Die Erweiterung lädt sie nie.",
   "6cc3364a242c": "Quelloffen",
   "c6c92f953eb6": "SVG Downloader ist MIT-lizenziert und sein vollständiger Quellcode ist öffentlich. Du musst dieser Erklärung nicht glauben — lies den Code auf <a href=\"https://github.com/Flozad/svg-downloader\">github.com/Flozad/svg-downloader</a> und prüfe genau, was er tut.",
   "06873543155f": "Änderungen und Kontakt",
